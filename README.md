@@ -4,7 +4,14 @@ Aplicação de terminal em Python para gerenciar restaurantes, desenvolvida dura
 
 ## Status
 
-Em desenvolvimento. Nesta etapa, o programa exibe o menu principal e trata a opção escolhida pelo usuário. O cadastro, a listagem e a ativação de restaurantes serão implementados ao longo do curso.
+Concluído.
+
+## Funcionalidades
+
+- Cadastrar restaurante com nome e categoria
+- Listar restaurantes com categoria e status
+- Ativar ou desativar um restaurante pelo nome
+- Menu interativo com tratamento de opção inválida
 
 ## Como executar
 
@@ -15,7 +22,8 @@ python3 app.py
 ## Conceitos praticados
 
 - Funções e organização do código
-- Condicionais
+- Listas e dicionários
+- Condicionais e laços de repetição
 - Tratamento de erros com `try`/`except`
 - Entrada e saída de dados pelo terminal
 - Módulo `os`
